@@ -64,8 +64,11 @@ As you work, regularly commit by:
 
 Once you commit in TortoiseGit you should see a new window that lets you 'Push'. You may do so or wait and do it later.
 
-To do the steps above in the terminal: `git commit`
-A new screen type will appear (vim text-editor view) and you can type your message in there.
+To do the steps above in the terminal:
+```
+git add .
+git commit -m "<put the commit message here (required)>"
+```
 
 Keep in mind that all commits are local, and are not pushed to the remote repo.
 To push:
