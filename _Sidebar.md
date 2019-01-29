@@ -1,3 +1,3 @@
-#Getting Started
-#Contributing
-#References 
+Getting Started
+Contributing
+References 
