@@ -6,4 +6,6 @@ Down below are the list of webhooks and what they are used for
 /webhook/gps -> relates to the last known position of the GPS
 /webhook/accelerometer -> relates to the last known acceleration data
 
-### /webhook/gps usage
+### /webhook/gps
+
+Usage: /webhook/gps GET -> this will respond with the last know position of the GPS
