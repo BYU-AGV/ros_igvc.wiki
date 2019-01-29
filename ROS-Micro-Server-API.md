@@ -8,4 +8,5 @@ Down below are the list of webhooks and what they are used for
 
 ### /webhook/gps
 
-Usage: /webhook/gps GET -> this will respond with the last know position of the GPS
+Usage: GET
+this will respond with the last know position of the GPS. There are no additional parameters required on the URL, it can be used as is. The response format is as follows.
