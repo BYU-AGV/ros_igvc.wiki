@@ -30,6 +30,7 @@ A reference for the .msg format can be found [here](http://wiki.ros.org/msg).
 |float64  | z  |
 
 type is the type of imu data, there are two types
+
 |Name    |Description                                    |
 |--------|-----------------------------------------------|
 |imu     |Standard unprocessed imu data, includes gravity|
