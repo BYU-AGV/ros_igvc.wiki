@@ -18,3 +18,5 @@ A reference for the .msg format can be found [here](http://wiki.ros.org/msg).
 |float64  |accuracy      |
 |float64  |speed         |
 |float64  |speed_accuracy|
+
+* Note on accuracy: Accuracy is measured by error range, units is meters.
