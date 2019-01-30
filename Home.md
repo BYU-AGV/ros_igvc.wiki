@@ -2,6 +2,8 @@ Welcome to BYU's IGVC Wiki!
 
 This wiki is devoted to creating the code for the IGVC robot we are making. The wiki will keep track of the structure of the project as well as help new comers know how to contribute. The wiki has several sections each help with different aspects.
 
+You can also keep an eye on how the project is developing through our blog https://byuigvc.blogspot.com/
+
 ### Getting Started
 If you need to setup the project this section will help you get started
 
