@@ -1,6 +1,10 @@
 ### Getting Started
 * [Cloning and Setting Up](https://github.com/BYU-IGVC/ros_igvc/wiki/Cloning-and-Setting-Up)
 ### Contributing
+* [GitHub Overall Structure](https://github.com/BYU-IGVC/ros_igvc/wiki/Github-Overall-Structure)
 * [GitHub Steps](https://github.com/BYU-IGVC/ros_igvc/wiki/Github-Steps)
-### References 
+* [Using our ROS_API](https://github.com/BYU-IGVC/ros_igvc/wiki/Using-the-Python-ROS_API)
+### References
+* [Custom Messages](https://github.com/BYU-IGVC/ros_igvc/wiki/Custom-Messages-Ref) 
+* [ROS Micro Server API](https://github.com/BYU-IGVC/ros_igvc/wiki/ROS-Micro-Server-API)
 ### Structure
