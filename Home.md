@@ -12,7 +12,7 @@ Our goal is to create an advanced system that can navigate through an obstacle f
 If you need to setup the project this section will help you get started
 
 ### Contributing
-In this section we will help you understand how to contribute, as well as learn how we manage all of our code. You will learn about git, merging requirements and how to use our API's
+In this section we will help you understand how to contribute, as well as learn how we manage all of our code. You will learn about git, merging requirements and how to use our API's. To get started with contributing check out our [guide](https://github.com/BYU-IGVC/ros_igvc/wiki/How-to-contribute)
 
 ### References
 This section contains a bunch of resources that maintain references about our code. Anytime you want to know how to use or run scripts, messages etc. will be kept here.
