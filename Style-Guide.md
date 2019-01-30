@@ -7,10 +7,8 @@ Author: The name of the creator of the script, Git will keep track of your contr
 
 Example:
 
-'
-'''
+\'''
 Discription: ROS node that recieves sensor information via a micro server
 Last Modified: 30 Jan 2019
 Author: Ben Brenkman
-'''
-'
+\'''
