@@ -2,6 +2,7 @@
 ### Getting Started
 * [Cloning and Setting Up](https://github.com/BYU-IGVC/ros_igvc/wiki/Cloning-and-Setting-Up)
 ### Contributing
+* [How to Contribute](https://github.com/BYU-IGVC/ros_igvc/wiki/How-to-contribute)
 * [GitHub Overall Structure](https://github.com/BYU-IGVC/ros_igvc/wiki/Github-Overall-Structure)
 * [GitHub Steps](https://github.com/BYU-IGVC/ros_igvc/wiki/Github-Steps)
 * [Using our ROS_API](https://github.com/BYU-IGVC/ros_igvc/wiki/Using-the-Python-ROS_API)
