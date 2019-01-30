@@ -8,3 +8,13 @@ A reference for the .msg format can be found [here](http://wiki.ros.org/msg).
 |int32    | x  |
 |int32    | y  |
 |int32    | z  |
+
+### gps.msg
+|Data Type|Name          |
+|---------|--------------|
+|float64  |latitude      |
+|float64  |longitude     |
+|float64  |altitude      |
+|float64  |accuracy      |
+|float64  |speed         |
+|float64  |speed_accuracy|
