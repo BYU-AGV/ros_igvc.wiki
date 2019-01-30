@@ -1,0 +1,1 @@
+In order to maintain consistency in the code, prevent errors during building there are several requirements that must be met before merging a branch with master. Both the party reviewing and creating the merge request are responsible for making sure these guidelines are met before approving the merging process.
