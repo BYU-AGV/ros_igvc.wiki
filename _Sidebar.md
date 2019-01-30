@@ -1,6 +1,4 @@
-# Getting Started
-### Setting Up
+### Getting Started
 * [Cloning and Setting Up](https://github.com/BYU-IGVC/ros_igvc/wiki/Cloning-and-Setting-Up)
-
-# Contributing
-References 
+### Contributing
+###References 
