@@ -48,23 +48,31 @@ import ros_api as ros              # this imports the ros_api module
 from ros_api import println        # this is a custom way to print and view data that mimicks Python3 syntax
 ```
 
+In every script you must also intialize a node for communication. This is done as follows:
+```
+ros.init_node(<name_of_node>)
+```
+This name must be unique, if you would like it to be based off of the same prefix you can pass a keyword argument anonymous. This is common practice for a subsriber node, but is not necessary if you manually make the nodes different.
+```
+ros.init_node(<name_of_node>, anonymous=True)
+```
+
 ### Sending Data:
 
 You create an object that will send data in a single line:
 ```
-pub = ros.ROS_Publisher(<name_of_node>, <topic>, <message>)
+pub = ros.ROS_Publisher(<topic>, <message>)
 ```
 where
 
 |Parameter        | Usage                                                                                     |
 |-----------------|-------------------------------------------------------------------------------------------|
-| <name_of_node>  | the name of the node that will be created to send messages, IT MUST BE UNIQUE             |
 | \<topic>        | the name of the topic, essentially the 'channel' it will talk on, must match the receiver |
 | \<message>      | the data structure to send, you can read more about messages [here](http://wiki.ros.org/msg)                     |
 
 An example of this would be:
 ```
-pub = ros.ROS_Publisher('test_publisher_node', 'this_must_match', msgs.coord)
+pub = ros.ROS_Publisher('this_must_match', msgs.coord)
 ```
 
 You would then send data by using:
@@ -84,7 +92,7 @@ In actual practice these messages should be in a loop, to continually update. Yo
 
 Similar to sending data, you create an object to receive the data (don't forget the other lines that belong at the top):
 ```
-sub = ros.ROS_Subscriber(<name_of_node>, <topic>, <message>, call=<function>)
+sub = ros.ROS_Subscriber(<topic>, <message>, call=<function>)
 ```
 where the arguments are the same as above, but `call=<function>` is new. The call parameter expects the name a callback function to execute whenever data is received. (You could leave `call` out and the default callback will simply print the data it receives, this is good just for a quick test).
 
@@ -96,7 +104,7 @@ def custom_callback(data):
 ```
 An example of this would be:
 ```
-sub = ros.ROS_Subscriber('test_subscriber_node', 'this_must_match', msgs.coord, call=custom_callback)
+sub = ros.ROS_Subscriber('this_must_match', msgs.coord, call=custom_callback)
 ```
 
 This would print out any data it receives (same as if you left `call` out). It should also be noted that this should also be in a loop since it is consistently just waiting to receive data. If you didn't loop then it would exit the program.
