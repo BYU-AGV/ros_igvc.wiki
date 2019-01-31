@@ -11,6 +11,6 @@ Example:
 '''
 Description: ROS node that receives sensor information via a micro server
 Last Modified: 30 Jan 2019
-Author: Ben Brenkman
+Author: John Doe
 '''
 ```
