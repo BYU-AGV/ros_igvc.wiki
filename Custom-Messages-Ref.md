@@ -2,6 +2,11 @@ Messages are how data is sent between nodes. If you want to publish or subscribe
 
 A reference for the .msg format can be found [here](http://wiki.ros.org/msg).
 
+We will be following a naming convention of general -> specific.
+For example, GPS information will have several custom messages. Some examples could be:
+
+`sensor_gps_raw`, `sensor_gps_vel`, `sensor_gps_pos`. A different sensor could be: `sensor_imu_raw`, etc.
+
 ### coord.msg
 |Data Type|Name|
 |---------|----|
