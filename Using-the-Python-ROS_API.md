@@ -1,5 +1,7 @@
 The purpose of the ros_api is to make interfacing with ROS easier. It contains classes that make it so you do very little in order to communicate between nodes.
 
+You can see a reference of all classes/functions implemented at the [ROS_API Ref](https://github.com/BYU-IGVC/ros_igvc/wiki/ROS_API-Ref) page.
+
 ---
 
 ## Setting Up For New Packages (skip if already in src file)
