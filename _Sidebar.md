@@ -8,7 +8,8 @@
 * [Using our ROS_API](https://github.com/BYU-IGVC/ros_igvc/wiki/Using-the-Python-ROS_API)
 * [Merging](https://github.com/BYU-IGVC/ros_igvc/wiki/Merging-Requirments)
 ### References
-* [Custom Messages](https://github.com/BYU-IGVC/ros_igvc/wiki/Custom-Messages-Ref) 
+* [Custom Messages](https://github.com/BYU-IGVC/ros_igvc/wiki/Custom-Messages-Ref)
 * [ROS Micro Server API](https://github.com/BYU-IGVC/ros_igvc/wiki/ROS-Micro-Server-API)
+* [ROS API](https://github.com/BYU-IGVC/ros_igvc/wiki/ROS_API-Ref)
 ### Structure
 * [Understanding the Structure](https://github.com/BYU-IGVC/ros_igvc/wiki/Understanding-the-Structure)
