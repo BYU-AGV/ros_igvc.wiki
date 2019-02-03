@@ -1,4 +1,4 @@
-Welcome to BYU's IGVC Wiki!
+Welcome to BYU's IGVC Wiki![![Build Status](https://travis-ci.org/BYU-IGVC/ros_igvc.svg?branch=master)](https://travis-ci.org/BYU-IGVC/ros_igvc)
 
 This wiki is devoted to creating the code for the IGVC robot we are making. The wiki will keep track of the structure of the project as well as help new comers know how to contribute. The wiki has several sections each help with different aspects.
 
