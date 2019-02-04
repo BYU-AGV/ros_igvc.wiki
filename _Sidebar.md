@@ -7,6 +7,7 @@
 * [GitHub Steps](https://github.com/BYU-IGVC/ros_igvc/wiki/Github-Steps)
 * [Using our ROS_API](https://github.com/BYU-IGVC/ros_igvc/wiki/Using-the-Python-ROS_API)
 * [Merging](https://github.com/BYU-IGVC/ros_igvc/wiki/Merging-Requirments)
+* [Style Guide](https://github.com/BYU-IGVC/ros_igvc/wiki/Style-Guide)
 ### References
 * [Custom Messages](https://github.com/BYU-IGVC/ros_igvc/wiki/Custom-Messages-Ref)
 * [ROS Micro Server API](https://github.com/BYU-IGVC/ros_igvc/wiki/ROS-Micro-Server-API)
