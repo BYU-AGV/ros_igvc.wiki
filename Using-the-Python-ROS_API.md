@@ -88,7 +88,7 @@ pub.send(32,10,500)
 pub.send(x=10,y=32,z=40)
 ```
 
-In actual practice these messages should be in a loop, to continually update. You can see this in the `test_pkg/src/test.py` file.
+In actual practice these messages should be in a loop, to continually update. You can see this in the `examples/src/example_subscriber.py` file.
 
 ### Receiving Data
 
@@ -113,4 +113,4 @@ This would print out any data it receives (same as if you left `call` out). It s
 
 ---
 
-I hope this was helpful, if you have questions just ask me (Isaac) or also take a look at the examples I wrote for a test [publisher (sending)](https://github.com/BYU-IGVC/ros_initial/blob/master/igvc_ws/src/test_pkg/src/test.py) and [subscriptor (receiving)](https://github.com/BYU-IGVC/ros_initial/blob/master/igvc_ws/src/test_recieve/src/r_test.py).
+I hope this was helpful, if you have questions just ask me (Isaac) or also take a look at the examples I wrote for a test [publisher (sending)](https://github.com/BYU-IGVC/ros_igvc/blob/master/igvc_ws/src/examples/src/example_publisher.py) and [subscriber (receiving)](https://github.com/BYU-IGVC/ros_igvc/blob/master/igvc_ws/src/examples/src/example_subscriber.py).
