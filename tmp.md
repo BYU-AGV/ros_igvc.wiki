@@ -1,5 +1,6 @@
 temporary page for setting up graphs
 
+![Alt text](https://g.gravizo.com/source/custom_mark10?https%3A%2F%2Fgithub.com%2FBYU-IGVC%2Fros_igvc%2Fwiki%2Ftmp)
 <details> 
 <summary></summary>
 custom_mark10
