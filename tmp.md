@@ -1,5 +1,7 @@
 temporary page for setting up graphs
 
+<details> 
+<summary></summary>
 custom_mark10
   digraph G {
     size ="4,4";
@@ -17,3 +19,4 @@ custom_mark10
     execute -> compare;
   }
 custom_mark10
+</details>
