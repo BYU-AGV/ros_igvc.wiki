@@ -3,7 +3,7 @@ temporary page for setting up graphs
 ![Alt text](https://g.gravizo.com/source/test_graph120?https%3A%2F%2Fgithub.com%2FBYU-IGVC%2Fros_igvc%2Fwiki%2Ftmp)
 <details> 
 <summary></summary>
-test_graph120
+custom_mark10
   digraph G {
     size ="4,4";
     main [shape=box];
@@ -19,7 +19,5 @@ test_graph120
     node [shape=box,style=filled,color=".7 .3 1.0"];
     execute -> compare;
   }
-test_graph120
+custom_mark10
 </details>
-
-more text
