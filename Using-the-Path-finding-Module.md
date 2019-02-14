@@ -98,3 +98,9 @@ print pathfinding.search(nodes, edges, [0,0], [1,0], algorithm='bfs', cost_funct
 ```
 [[0.0, 0.0], [2.0, 0.0], [1.0, 0.0]]
 ```
+
+---
+
+Some Notes:
+- If a path does not exist, currently it will simply return the start node, I plan on changing this to return the closest path very soon.
+- If you pass the points inside nodes and edges as tuples it will fail (eg `nodes = [(0,0)...]`). I also plan on fixing this soon so both tuples and lists will work interchangably
