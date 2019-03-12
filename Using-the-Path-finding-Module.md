@@ -76,6 +76,7 @@ This is the type of heuristic (distance) function to use. This is an optional ke
 |----|----------------|
 |Euclidean|`'euclid'`|
 |Manhattan|`'man'`|
+|GPS|`'gps'`|
 
 So to run using the manhattan distance heuristic (this would run A* since that is the default algorithm), you would do:
 ```
